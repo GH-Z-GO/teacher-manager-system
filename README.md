@@ -1,3 +1,4 @@
+
 # 学生成绩分析系统
 
 一个简洁的学生成绩分析系统，采用前后端分离架构。
@@ -49,6 +50,19 @@ GradeAnalysisSystem/
 ```
 ![输入图片说明](doc/image.png)
 ## 快速启动
+
+![输入图片说明](doc/image.png)
+
+
+![输入图片说明](doc/image.png)
+
+
+![输入图片说明](doc/image.png)
+
+
+![输入图片说明](doc/image.png)
+
+
 
 ### 1. 数据库部署
 
