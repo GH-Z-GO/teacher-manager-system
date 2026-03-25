@@ -52,7 +52,7 @@ GradeAnalysisSystem/
 ## 快速启动
 
 
-
+![输入图片说明](doc/image1.png)
 
 
 
