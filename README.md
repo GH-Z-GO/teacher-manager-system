@@ -47,7 +47,7 @@ GradeAnalysisSystem/
     ├── grade_analysis_system.sql  # 数据库脚本
     └── 项目设计报告.md
 ```
-
+![输入图片说明](doc/image.png)
 ## 快速启动
 
 ### 1. 数据库部署
