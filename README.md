@@ -60,6 +60,8 @@ GradeAnalysisSystem/
 
 ![输入图片说明](doc/image2.png)
 
+![输入图片说明](doc/image3.png)
+
 ## 快速启动
 
 
