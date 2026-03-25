@@ -51,6 +51,8 @@ GradeAnalysisSystem/
 
 ## 运行效果图展示
 
+![输入图片说明](doc/image0.png)
+
 ![输入图片说明](doc/image.png)
 
 
