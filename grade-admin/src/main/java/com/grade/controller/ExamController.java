@@ -31,19 +31,19 @@ public class ExamController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody Exam exam) {
+    public R<String> add(@RequestBody Exam exam) {
         examMapper.insert(exam);
         return R.success("创建成功");
     }
     
     @PutMapping
-    public R<Void> update(@RequestBody Exam exam) {
+    public R<String> update(@RequestBody Exam exam) {
         examMapper.updateById(exam);
         return R.success("更新成功");
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         examMapper.deleteById(id);
         return R.success("删除成功");
     }

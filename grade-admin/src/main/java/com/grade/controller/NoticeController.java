@@ -31,13 +31,13 @@ public class NoticeController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody Notice notice) {
+    public R<String> add(@RequestBody Notice notice) {
         noticeMapper.insert(notice);
         return R.success("发布成功");
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         noticeMapper.deleteById(id);
         return R.success("删除成功");
     }

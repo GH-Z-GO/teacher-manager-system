@@ -18,7 +18,7 @@ public class ParentBindingController {
     private ParentBindingService parentBindingService;
     
     @PostMapping("/apply")
-    public R<Void> apply(@RequestParam Long studentId, @RequestParam Long parentId) {
+    public R<String> apply(@RequestParam Long studentId, @RequestParam Long parentId) {
         parentBindingService.applyBinding(parentId, studentId);
         return R.success("申请已提交，请等待审核");
     }
@@ -31,7 +31,7 @@ public class ParentBindingController {
     }
     
     @PostMapping("/audit")
-    public R<Void> audit(@RequestBody BindingAuditDTO dto, Authentication authentication) {
+    public R<String> audit(@RequestBody BindingAuditDTO dto, Authentication authentication) {
         Long auditUserId = (Long) authentication.getPrincipal();
         parentBindingService.audit(dto, auditUserId);
         return R.success("审核完成");

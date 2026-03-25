@@ -21,7 +21,7 @@ public class AuthController {
     }
     
     @GetMapping("/logout")
-    public R<Void> logout() {
+    public R<String> logout() {
         return R.success("退出成功");
     }
 }

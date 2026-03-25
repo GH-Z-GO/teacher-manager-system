@@ -31,19 +31,19 @@ public class StudentController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody Student student) {
+    public R<String> add(@RequestBody Student student) {
         studentService.add(student);
         return R.success("添加成功");
     }
     
     @PutMapping
-    public R<Void> update(@RequestBody Student student) {
+    public R<String> update(@RequestBody Student student) {
         studentService.update(student);
         return R.success("更新成功");
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         studentService.delete(id);
         return R.success("删除成功");
     }

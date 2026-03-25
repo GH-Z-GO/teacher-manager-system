@@ -31,19 +31,19 @@ public class SubjectController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody Subject subject) {
+    public R<String> add(@RequestBody Subject subject) {
         subjectMapper.insert(subject);
         return R.success("添加成功");
     }
     
     @PutMapping
-    public R<Void> update(@RequestBody Subject subject) {
+    public R<String> update(@RequestBody Subject subject) {
         subjectMapper.updateById(subject);
         return R.success("更新成功");
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         subjectMapper.deleteById(id);
         return R.success("删除成功");
     }

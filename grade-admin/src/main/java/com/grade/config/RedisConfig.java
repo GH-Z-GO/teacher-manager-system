@@ -30,7 +30,7 @@ public class RedisConfig {
         mapper.activateDefaultTyping(LaissezFaireSubTypeValidator.instance, ObjectMapper.DefaultTyping.NON_FINAL);
         
         // 使用Jackson2JsonRedisSerializer序列化value
-        Jackson2JsonRedisSerializer<Object> serializer = new Jackson2JsonRedisSerializer<>(mapper, Object.class);
+        Jackson2JsonRedisSerializer<Object> serializer = new Jackson2JsonRedisSerializer<>(Object.class);
         
         // key使用StringRedisSerializer
         StringRedisSerializer stringSerializer = new StringRedisSerializer();

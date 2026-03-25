@@ -31,19 +31,19 @@ public class ClassController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody GradeClass gradeClass) {
+    public R<String> add(@RequestBody GradeClass gradeClass) {
         gradeClassMapper.insert(gradeClass);
         return R.success("添加成功");
     }
     
     @PutMapping
-    public R<Void> update(@RequestBody GradeClass gradeClass) {
+    public R<String> update(@RequestBody GradeClass gradeClass) {
         gradeClassMapper.updateById(gradeClass);
         return R.success("更新成功");
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         gradeClassMapper.deleteById(id);
         return R.success("删除成功");
     }

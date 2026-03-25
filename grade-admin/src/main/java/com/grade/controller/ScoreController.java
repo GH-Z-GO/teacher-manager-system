@@ -18,13 +18,13 @@ public class ScoreController {
     private ScoreService scoreService;
     
     @PostMapping("/input")
-    public R<Void> inputScore(@RequestBody ScoreInputDTO dto) {
+    public R<String> inputScore(@RequestBody ScoreInputDTO dto) {
         scoreService.inputScore(dto);
         return R.success("录入成功");
     }
     
     @PostMapping("/batchInput")
-    public R<Void> batchInput(@RequestBody List<ScoreInputDTO> scores) {
+    public R<String> batchInput(@RequestBody List<ScoreInputDTO> scores) {
         scoreService.batchInput(scores);
         return R.success("批量录入成功");
     }
@@ -45,7 +45,7 @@ public class ScoreController {
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         scoreService.delete(id);
         return R.success("删除成功");
     }

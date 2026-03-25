@@ -39,13 +39,13 @@ public class MessageController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody Message message) {
+    public R<String> add(@RequestBody Message message) {
         messageMapper.insert(message);
         return R.success("发送成功");
     }
     
     @PutMapping("/read/{id}")
-    public R<Void> markRead(@PathVariable Long id) {
+    public R<String> markRead(@PathVariable Long id) {
         Message message = messageMapper.selectById(id);
         if (message != null) {
             message.setIsRead(1);
@@ -55,7 +55,7 @@ public class MessageController {
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         messageMapper.deleteById(id);
         return R.success("删除成功");
     }

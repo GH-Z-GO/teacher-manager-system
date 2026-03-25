@@ -30,19 +30,19 @@ public class SysUserController {
     }
     
     @PostMapping
-    public R<Void> add(@RequestBody SysUser user) {
+    public R<String> add(@RequestBody SysUser user) {
         sysUserService.add(user);
         return R.success("添加成功");
     }
     
     @PutMapping
-    public R<Void> update(@RequestBody SysUser user) {
+    public R<String> update(@RequestBody SysUser user) {
         sysUserService.update(user);
         return R.success("更新成功");
     }
     
     @DeleteMapping("/{id}")
-    public R<Void> delete(@PathVariable Long id) {
+    public R<String> delete(@PathVariable Long id) {
         sysUserService.delete(id);
         return R.success("删除成功");
     }
