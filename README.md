@@ -51,16 +51,10 @@ GradeAnalysisSystem/
 ![输入图片说明](doc/image.png)
 ## 快速启动
 
-![输入图片说明](doc/image.png)
 
 
-![输入图片说明](doc/image.png)
 
 
-![输入图片说明](doc/image.png)
-
-
-![输入图片说明](doc/image.png)
 
 
 
